@@ -71,5 +71,5 @@ root@photonos [ / ]# networkctl status eth3
       HW Address: 00:0d:3a:83:5f:bf (Microsoft Corp.)
 root@photonos [ / ]#
 ```
-- Is there a driver 'hv_netsvc' for ESXi? Afaik unfortunately No.
-- Is there a driver 'mlx4_en' for ESXi? None of the ESXi adapter drivers 'MT27500/MT27520 Family [ConnectX-3/ConnectX-3 Pro Virtual Function' includes the PCI ID '15b3:61b0 Mellanox Technologies Device'.
+- Which driver support for ESXi on Azure did you find? Unfortunately there is no ootb driver support at all. 'hv_netsvc' is part of the Linux Integration Services for Hyper-V and Azure only. None of the ESXi adapter drivers 'MT27500/MT27520 Family [ConnectX-3/ConnectX-3 Pro Virtual Function' includes in 'mlx4_en' some sort of missing piece in ACPI-based detection and the PCI ID '15b3:61b0 Mellanox Technologies Device'.
+ESXi on a Hyper-V VM differs from an Azure VM. In my findings the community supported net-tulip ethernet driver (https://vibsdepot.v-front.de/wiki/index.php/Net-tulip, https://www.vembu.com/blog/installing-esxi-6-0-in-a-hyper-v-virtual-machine/) does not work in an Azure VM setup. 
