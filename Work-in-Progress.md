@@ -1,4 +1,4 @@
-# Work in progress
+Status: 25.02.2020
 - Does this ESXi-setup-in-an-Azure-VM work? No.
 - Are you working on this? Yes. It's some sort of a homelab project.
 - What hardware are you using? The hardware actually used is an Azure Standard_E4s_v3 offering. A Standard_E4s_v3 offering includes a Hyper-V biased Virtual Machine with 4 vCPU, 32 GB RAM, accelerated networking and with premium disk support.
