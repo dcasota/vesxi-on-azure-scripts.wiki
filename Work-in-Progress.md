@@ -1,3 +1,8 @@
+Status: 04.11.2021
+- Does this ESXi-setup-in-an-Azure-VM work? No.
+- Why did you catch up after almost 18 months? There were several interesting updates: ESXi 7.0.3 has been released with somewhat more functionality for Tanzu stuff. And the Azure Standard_E4s_v3 virtual machine offering has changed and includes actually Mellanox ConnectX-4 adapters. Hence, it was time to refresh this lab project.
+- What did you change in the setup? Instead of trying to make run an older version of ESXi (6.x) which offers VMkernel compatibility for Linux drivers, the goal always was to learn from a cross-nested setup with latest bits. In addition, from Photon 2.0 up to Photon 4.0 revision 1, you can make run flawlessly an Azure GenV2 image for uefi compatibility purposes. Also, an improvement for the setup was to switch to Ventoy, a tiny tool which makes run ISO images easily for mbr/uefi and it offers injection entrypoints for serial console redirection params and for files changements.
+
 Status: 25.02.2020
 - Does this ESXi-setup-in-an-Azure-VM work? No.
 - Are you working on this? Yes. It's some sort of a homelab project.
