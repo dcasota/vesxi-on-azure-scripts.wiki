@@ -1,3 +1,7 @@
+Status: 26.07.2022
+- Does this ESXi-setup-in-an-Azure-VM work? No.
+- I wanted to make it more user friendly to provision a ESXi in an Azure VM for lab purposes. With the new script version, the ESXi iso is dynamically created inside a Windows Server VM with installed ESXi-Customizer script and processed inside a Photon OS VM do be startable at boot time using the Ventoy injection meccano. 
+
 Status: 04.11.2021
 - Does this ESXi-setup-in-an-Azure-VM work? No.
 - Why did you catch up after almost 18 months? There were several interesting updates: ESXi 7.0.3 has been released with somewhat more functionality for Tanzu stuff. And the Azure Standard_E4s_v3 virtual machine offering has changed and includes actually Mellanox ConnectX-4 adapters. Hence, it was time to refresh this lab project.
