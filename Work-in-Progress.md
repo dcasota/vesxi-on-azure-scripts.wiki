@@ -1,6 +1,7 @@
 Status: 26.07.2022
 - Does this ESXi-setup-in-an-Azure-VM work? No.
-- I wanted to make it more user friendly to provision a ESXi in an Azure VM for lab purposes. With the new script version, the ESXi iso is dynamically created inside a Windows Server VM with installed ESXi-Customizer script and processed inside a Photon OS VM do be startable at boot time using the Ventoy injection meccano. 
+- The provisioning is more user-friendly. With the new script version only the creation of an Azure image of Photon OS is a prerequisite.
+- Older prerequisites have been automated: The ESXi iso is dynamically created inside a helper Windows Server VM with installed ESXi-Customizer script and later stored inside a Photon OS VM do be startable at boot time using the Ventoy injection meccano. 
 
 Status: 04.11.2021
 - Does this ESXi-setup-in-an-Azure-VM work? No.
